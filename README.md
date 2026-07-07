@@ -2,7 +2,7 @@
 
 A responsive front-end e-commerce product catalog built using **vanilla HTML, CSS, and JavaScript** — no frameworks, no libraries. Includes live search, category filtering, and a fully functional shopping cart with persistent storage.
 
-**Live Demo:** [Add your deployed link here]
+**Live Demo:** [https://cartly-catalog-433053.netlify.app/] 
 
 ---
 
