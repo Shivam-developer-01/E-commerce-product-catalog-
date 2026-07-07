@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartly — Product Catalog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">Cart<span>ly</span></div>
+
+      <div class="search-wrap">
+        <input type="text" id="searchInput" placeholder="Search for products, brands and more">
+        <span class="search-icon">🔍</span>
+      </div>
+
+      <button class="cart-btn" id="cartBtn">
+        <span class="cart-icon">🛒</span>
+        <span>Cart</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== CATEGORY FILTER BAR ===== -->
+  <nav class="category-bar" id="categoryBar">
+    <button class="cat-btn active" data-category="all">All</button>
+    <button class="cat-btn" data-category="electronics">Electronics</button>
+    <button class="cat-btn" data-category="fashion">Fashion</button>
+    <button class="cat-btn" data-category="home">Home & Living</button>
+    <button class="cat-btn" data-category="beauty">Beauty</button>
+  </nav>
+
+  <!-- ===== MAIN PRODUCT GRID ===== -->
+  <main class="main-content">
+    <h1 class="page-title">Discover products</h1>
+    <p class="result-count" id="resultCount"></p>
+    <div class="product-grid" id="productGrid"></div>
+    <p class="empty-state" id="emptyState" hidden>No products match your search. Try a different keyword.</p>
+  </main>
+
+  <!-- ===== CART SIDEBAR ===== -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button class="close-btn" id="closeCart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <p>Built with HTML, CSS &amp; JavaScript — a front-end product catalog demo.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
